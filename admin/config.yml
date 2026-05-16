@@ -1,0 +1,67 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: images
+public_folder: images
+
+locale: fr
+
+collections:
+  - name: site
+    label: "Contenu du site"
+    files:
+      - label: "🎉 Accueil (Hero)"
+        name: hero
+        file: content.json
+        fields:
+          - { label: "Édition (petite ligne en haut)", name: hero_label, widget: string }
+          - { label: "Sous-titre festival", name: hero_edition, widget: string }
+          - { label: "Dates du festival", name: hero_dates, widget: string }
+          - { label: "Lieu", name: hero_lieu, widget: string }
+          - { label: "Montage / Démontage (ligne courte)", name: hero_montage, widget: string }
+          - { label: "Bouton billetterie (texte)", name: hero_btn, widget: string }
+
+          - { label: "─── Thème : L'Exo-Forêt ───", name: _sep1, widget: hidden, default: "" }
+          - { label: "Poème (une ligne par retour à la ligne)", name: theme_poem, widget: text }
+          - { label: "Paragraphe 1", name: theme_p1, widget: text }
+          - { label: "Paragraphe 2", name: theme_p2, widget: text }
+          - { label: "Paragraphe 3", name: theme_p3, widget: text }
+
+          - { label: "─── Les 3 piliers ───", name: _sep2, widget: hidden, default: "" }
+          - { label: "Pilier 1 — Icône", name: pillar1_icon, widget: string }
+          - { label: "Pilier 1 — Titre", name: pillar1_title, widget: string }
+          - { label: "Pilier 1 — Texte", name: pillar1_text, widget: text }
+          - { label: "Pilier 2 — Icône", name: pillar2_icon, widget: string }
+          - { label: "Pilier 2 — Titre", name: pillar2_title, widget: string }
+          - { label: "Pilier 2 — Texte", name: pillar2_text, widget: text }
+          - { label: "Pilier 3 — Icône", name: pillar3_icon, widget: string }
+          - { label: "Pilier 3 — Titre", name: pillar3_title, widget: string }
+          - { label: "Pilier 3 — Texte", name: pillar3_text, widget: text }
+
+          - { label: "─── Nouveauté 2026 ───", name: _sep3, widget: hidden, default: "" }
+          - { label: "Intro nouveauté", name: novelty_intro, widget: text }
+          - { label: "Timeline — Montage (texte)", name: timeline1, widget: text }
+          - { label: "Timeline — Festival (texte)", name: timeline2, widget: text }
+          - { label: "Timeline — Démontage (texte)", name: timeline3, widget: text }
+
+          - { label: "─── Transport ───", name: _sep4, widget: hidden, default: "" }
+          - { label: "Intro transport", name: transport_intro, widget: text }
+          - { label: "Bus — texte", name: transport_bus, widget: text }
+          - { label: "Covoiturage — texte", name: transport_covoit, widget: text }
+          - { label: "Vélo — texte", name: transport_velo, widget: text }
+          - { label: "Navettes — texte", name: transport_navette, widget: text }
+
+          - { label: "─── Tarifs ───", name: _sep5, widget: hidden, default: "" }
+          - { label: "Montant (ex: ~56 €)", name: price_amount, widget: string }
+          - { label: "Unité (ex: participation / personne)", name: price_unit, widget: string }
+          - { label: "Détail (ex: pour 4 jours…)", name: price_per, widget: string }
+          - { label: "Notes en bas des tarifs", name: price_notes, widget: text }
+
+          - { label: "─── Inscription ───", name: _sep6, widget: hidden, default: "" }
+          - { label: "Texte section inscription", name: inscription_text, widget: text }
+
+          - { label: "─── Contact & Footer ───", name: _sep7, widget: hidden, default: "" }
+          - { label: "Intro contact", name: contact_intro, widget: string }
+          - { label: "Footer — ligne 1", name: footer_line1, widget: string }
+          - { label: "Footer — ligne 2", name: footer_line2, widget: string }
